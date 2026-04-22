@@ -1,45 +1,60 @@
-.<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi primera página</title>
+    <title>Nico - Desarrollador Frontend</title>
   </head>
   <body>
-    <h1>Hola soy nicx</h1>
-    <h2>Estudiante de ingenieria informatica</h2>
 
-    <p>Estoy aprendiendo desarrollo frontend</p>
-    <h3>Mis tecnologias</h3>
-    <p>Actualmente estoy aprendiendo <strong>HTML</strong>,<strong>CSS</strong> y <strong>JAVASCRIPT</strong>.</p>
-    <h3>contacto</h3>
-    <p>puedes escribirme a <em>nicosecallejas@gmail.com</em></p>
-    <p><a href = "https://github.com/nicotapix">Mi github</a></p>
-    <h3>lo que estoy aprendiendo:</h3>
-    <ul>
-        <li>Git & Github</li>
-        <li>Html semantico</li>
-        <li>Css y Flexbox</li>
-        <li>Javascript</li>
-        <li>React</li>
-    </ul>
-    <h3>Mi meta en numeros</h3>
-    <ol>
-        <li>Dominar Html y Css</li>
-        <li>Aprender javascript</li>
-        <li>Construir proyectos con react</li>
-        <li>Conseguir mi primer trabajo como frontend</li>
-    </ol>
+    <header>
+      <h1>Hola, soy Nico</h1>
+      <h2>Estudiante de Ingeniería Informática</h2>
+    </header>
 
-    <h3>contactame</h3>
-    <form>
-        <label>Nombre:</label><br>
-        <input type="text" placeholder="Tu Nombre"><br><br>
-        <label>Email:</label><br>
-        <input type="email" placeholder="Tu Email"><br><br>
-        <label>Mensaje:</label><br>
-        <textarea placeholder="Escribe tu mensaje aqui"></textarea><br><br>
-        <button type="sumbit">Enviar</button>
-    </form>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+
+      <section id="sobre-mi">
+        <h2>Sobre mí</h2>
+        <p>Soy de Villavicencio, Colombia. Estoy aprendiendo 
+        desarrollo frontend y me apasiona crear cosas para la web.</p>
+      </section>
+
+      <section id="tecnologias">
+        <h2>Lo que estoy aprendiendo</h2>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>HTML semántico</li>
+          <li>CSS y Flexbox</li>
+          <li>JavaScript</li>
+          <li>React</li>
+        </ul>
+      </section>
+
+      <section id="contacto">
+        <h2>Contáctame</h2>
+        <form>
+          <label>Nombre:</label><br>
+          <input type="text" placeholder="Tu nombre"><br><br>
+          <label>Email:</label><br>
+          <input type="email" placeholder="Tu email"><br><br>
+          <label>Mensaje:</label><br>
+          <textarea placeholder="Escribe tu mensaje aquí"></textarea><br><br>
+          <button type="submit">Enviar</button>
+        </form>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>Hecho por Nico — <a href="https://github.com/nicotapix">GitHub</a></p>
+    </footer>
+
   </body>
 </html>
