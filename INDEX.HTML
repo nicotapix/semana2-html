@@ -2,7 +2,7 @@
 <html lang="es">
   <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Description" content="Página personal de Nico, estudiante de ingeniería informática aprendiendo frontend">
     <title>Nico - Desarrollador Frontend</title>
   </head>
   <body>
@@ -39,13 +39,13 @@
 
       <section id="contacto">
         <h2>Contáctame</h2>
-        <form>
-          <label>Nombre:</label><br>
-          <input type="text" placeholder="Tu nombre"><br><br>
-          <label>Email:</label><br>
-          <input type="email" placeholder="Tu email"><br><br>
-          <label>Mensaje:</label><br>
-          <textarea placeholder="Escribe tu mensaje aquí"></textarea><br><br>
+        <form aria-label="Formulario de contacto">
+          <label for="nombre">Nombre:</label><br>
+          <input type="text" id="nombre" placeholder="Tu nombre"><br><br>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" placeholder="Tu email"><br><br>
+          <label for="mensaje">Mensaje:</label><br>
+          <textarea id="mensaje" placeholder="Escribe tu mensaje aquí"></textarea><br><br>
           <button type="submit">Enviar</button>
         </form>
       </section>
